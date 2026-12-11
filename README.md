@@ -41,13 +41,28 @@ the file names.
 
 ## Install
 
+### From GitHub (works today)
+
 ```bash
-npm install -D cf-sw-manifest
+npm install -D github:zp6ahp/cf-sw-manifest
 ```
 
-Or run without installing:
+Or install the release tarball:
 
 ```bash
+npm install -D https://github.com/zp6ahp/cf-sw-manifest/releases/download/v0.1.0/cf-sw-manifest-0.1.0.tgz
+```
+
+Run without a permanent install:
+
+```bash
+npx --yes --package=github:zp6ahp/cf-sw-manifest sw-manifest --root dist
+```
+
+### From npm
+
+```bash
+npm install -D cf-sw-manifest
 npx cf-sw-manifest --root dist
 ```
 
