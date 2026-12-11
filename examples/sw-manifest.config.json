@@ -1,0 +1,8 @@
+{
+  "root": "dist",
+  "out": "sw-manifest.js",
+  "include": ["**/*.html", "**/*.css", "**/*.js", "icons/**"],
+  "exclude": ["**/*.map", "sw.js"],
+  "extra": ["./admin"],
+  "cachePrefix": "app-"
+}

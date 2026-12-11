@@ -1,0 +1,44 @@
+{
+  "name": "@zp6ahp/sw-manifest",
+  "version": "0.1.0",
+  "description": "Content-hashed service-worker precache manifest for static sites.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "sw-manifest": "./src/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./cli": "./src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "pack:check": "npm pack --dry-run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "service-worker",
+    "precache",
+    "manifest",
+    "static-site",
+    "cloudflare-pages",
+    "pwa",
+    "cache"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zp6ahp/cf-sw-manifest.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zp6ahp/cf-sw-manifest/issues"
+  },
+  "homepage": "https://github.com/zp6ahp/cf-sw-manifest#readme"
+}
