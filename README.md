@@ -1,5 +1,8 @@
 # cf-sw-manifest
 
+[![checks](https://github.com/zp6ahp/cf-sw-manifest/actions/workflows/ci.yml/badge.svg)](https://github.com/zp6ahp/cf-sw-manifest/actions/workflows/ci.yml)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **Stop forgetting new JS files in your service-worker cache.**
 
 A tiny, zero-dependency CLI that builds a content-hashed precache manifest for static sites —
