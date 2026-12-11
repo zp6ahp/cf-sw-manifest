@@ -1,4 +1,4 @@
-# @zp6ahp/sw-manifest
+# cf-sw-manifest
 
 **Stop forgetting new JS files in your service-worker cache.**
 
@@ -39,13 +39,13 @@ the file names.
 ## Install
 
 ```bash
-npm install -D @zp6ahp/sw-manifest
+npm install -D cf-sw-manifest
 ```
 
 Or run without installing:
 
 ```bash
-npx @zp6ahp/sw-manifest --root dist
+npx cf-sw-manifest --root dist
 ```
 
 ---
@@ -171,7 +171,7 @@ Manifest is stale: /path/to/dist/sw-manifest.js
 ## Programmatic API
 
 ```js
-import { buildManifest, checkManifest, writeManifest } from "@zp6ahp/sw-manifest";
+import { buildManifest, checkManifest, writeManifest } from "cf-sw-manifest";
 
 const source = await buildManifest({ root: "dist", format: "js" });
 const result = await writeManifest({ root: "dist" });

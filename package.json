@@ -1,5 +1,5 @@
 {
-  "name": "@zp6ahp/sw-manifest",
+  "name": "cf-sw-manifest",
   "version": "0.1.0",
   "description": "Content-hashed service-worker precache manifest for static sites.",
   "type": "module",
